@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amr Galal | Data Analyst Portfolio</title>
+<meta name="description" content="Amr Galal, Data Analyst in Cairo. Power BI, Tableau, Excel and SQL dashboards built on 5+ years of Training and Development experience.">
+<meta name="theme-color" content="#06121f">
+<meta property="og:title" content="Amr Galal | Data Analyst Portfolio">
+<meta property="og:description" content="Power BI, Tableau and Excel projects: from raw data to business decisions.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236366f1'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#06121f; --bg-alt:#0a1829; --card:#0d1d31; --border:#1b2f4a;
+  --text:#eaf2fb; --text-dim:#9db0c8;
+  --g1:#06b6d4; --g2:#14b8a6; --g3:#e5b13a;
+  --radius:16px; --shadow:0 20px 50px rgba(0,0,0,.35);
+}
+body{background:radial-gradient(1100px 600px at 85% -10%,rgba(0,217,245,.14),transparent 60%),var(--bg)}
+body::before,body::after{opacity:.3}
+header{background:rgba(3,26,38,.88)}
+.nav-links.open{background:rgba(3,26,38,.97)}
+.hero::after{background:radial-gradient(600px circle at var(--mx,50%) var(--my,50%),rgba(0,217,245,.2),transparent 60%)}
+.btn-primary,.cta-btn,.filter-btn.active{color:#021822}
+.proj-thumb{background:linear-gradient(135deg,#0a3348,#04202e)}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.65;overflow-x:hidden;}
+html{scroll-behavior:smooth;}
+a{color:inherit;text-decoration:none;}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px;}
+section{padding:84px 0;}
+.gradient-text{background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gShift 6s linear infinite;}
+@keyframes gShift{to{background-position:200% center;}}
+h2{font-size:1.95rem;font-weight:800;text-align:center;}
+.lead{text-align:center;color:var(--text-dim);max-width:500px;margin:10px auto 46px;font-size:.94rem;}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:none;}
+
+body::before,body::after{content:"";position:fixed;width:380px;height:380px;border-radius:50%;filter:blur(100px);opacity:.16;pointer-events:none;z-index:-1;animation:floatOrb 14s ease-in-out infinite alternate;}
+body::before{top:5%;left:-160px;background:var(--g1);}
+body::after{right:-160px;bottom:10%;background:var(--g2);animation-delay:-7s;}
+@keyframes floatOrb{to{transform:translate3d(36px,-22px,0) scale(1.1);}}
+
+header{position:sticky;top:0;z-index:50;background:rgba(6,18,31,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+nav{max-width:1080px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;}
+.logo{font-weight:800;font-size:1.05rem;}
+.nav-links{display:flex;gap:26px;font-size:.88rem;color:var(--text-dim);}
+.nav-links a{position:relative;}
+.nav-links a::after{content:'';position:absolute;left:0;bottom:-4px;width:0;height:2px;background:linear-gradient(90deg,var(--g1),var(--g2));transition:width .25s ease;}
+.nav-links a:hover{color:#fff;}
+.nav-links a:hover::after{width:100%;}
+.cta-btn{background:linear-gradient(120deg,var(--g1),var(--g2));color:#fff;padding:9px 18px;border-radius:20px;font-weight:700;font-size:.82rem;border:none;cursor:pointer;position:relative;overflow:hidden;}
+@media(max-width:800px){.nav-links{display:none;}}
+
+.hero{position:relative;min-height:85vh;display:flex;align-items:center;overflow:hidden;}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.55;}
+.hero-grid{position:relative;z-index:1;display:flex;gap:56px;align-items:center;flex-wrap:wrap;}
+.hero-text{flex:1;min-width:300px;}
+.hi{color:var(--g2);font-weight:700;font-size:.92rem;}
+.hero-text h1{font-size:2.7rem;font-weight:800;margin:6px 0 12px;}
+.role-line{font-size:1.1rem;font-weight:700;min-height:1.5rem;margin-bottom:10px;}
+.role-line::after{content:'|';animation:blink 1s step-end infinite;color:var(--g3);}
+@keyframes blink{50%{opacity:0;}}
+.location{color:var(--text-dim);font-size:.84rem;margin-bottom:12px;}
+.bio{color:var(--text-dim);max-width:440px;font-size:.94rem;margin-bottom:20px;}
+.socials{display:flex;gap:11px;margin-bottom:24px;}
+.socials a{width:40px;height:40px;border-radius:10px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--text-dim);background:var(--card);transition:.25s ease;}
+.socials a:hover{transform:translateY(-4px);color:#fff;box-shadow:0 0 0 2px var(--g1),0 8px 20px rgba(6,182,212,.35);}
+.socials svg{width:18px;height:18px;fill:currentColor;}
+.hero-actions{display:flex;gap:12px;}
+.btn-primary{background:linear-gradient(120deg,var(--g1),var(--g2));color:#fff;padding:12px 24px;border-radius:24px;font-weight:700;font-size:.9rem;position:relative;overflow:hidden;transition:transform .2s ease,box-shadow .3s ease;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(6,182,212,.4);}
+.btn-outline{border:1.5px solid var(--border);padding:12px 24px;border-radius:24px;font-weight:700;font-size:.9rem;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease;}
+.btn-outline:hover{border-color:var(--g2);transform:translateY(-2px);}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:rippleAnim .6s ease-out;pointer-events:none;}
+@keyframes rippleAnim{to{transform:scale(3);opacity:0;}}
+.hero-photo{position:relative;flex-shrink:0;}
+.hero-photo::before{content:"";position:absolute;inset:-14px;border-radius:26px;background:linear-gradient(135deg,var(--g1),var(--g2),var(--g3));opacity:.5;filter:blur(18px);animation:glowPulse 3s ease-in-out infinite;}
+@keyframes glowPulse{50%{opacity:.85;}}
+.hero-photo img{position:relative;width:220px;height:260px;object-fit:cover;border-radius:18px;border:1px solid var(--border);display:block;}
+.badge{position:absolute;bottom:-12px;right:-12px;background:var(--bg-alt);border:1px solid var(--border);padding:6px 12px;border-radius:20px;font-size:.72rem;display:flex;align-items:center;gap:6px;animation:badgeBounce 2s ease-in-out infinite;}
+.badge::before{content:'';width:7px;height:7px;background:var(--g3);border-radius:50%;}
+@keyframes badgeBounce{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+
+#about{background:var(--bg-alt);}
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;}
+.about-text{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;font-size:.9rem;color:var(--text-dim);box-shadow:var(--shadow);}
+.about-text strong{color:var(--g2);}
+.info-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;}
+.info-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:15px;transition:transform .25s ease,border-color .25s ease;}
+.info-card:hover{transform:translateY(-4px);border-color:var(--g1);}
+.info-card .ic{font-size:1.15rem;margin-bottom:6px;}
+.info-card h4{font-size:.85rem;margin-bottom:4px;}
+.info-card p{font-size:.75rem;color:var(--text-dim);}
+@media(max-width:760px){.about-grid{grid-template-columns:1fr;}}
+
+.radar-wrap{display:flex;justify-content:center;padding:0 10px;}
+.radar-svg{width:100%;max-width:420px;height:auto;display:block;}
+.radar-fill{stroke-dasharray:1400;stroke-dashoffset:1400;animation:radarDraw 1.6s ease forwards;}
+@keyframes radarDraw{to{stroke-dashoffset:0;}}
+
+.timeline{position:relative;max-width:760px;margin:0 auto;padding-left:24px;border-left:2px solid var(--border);}
+.tl-item{position:relative;margin-bottom:22px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;transition:transform .25s ease,border-color .25s ease;}
+.tl-item:hover{transform:translateY(-3px);border-color:var(--g1);}
+.tl-item::before{content:'';position:absolute;left:-31px;top:22px;width:11px;height:11px;background:linear-gradient(135deg,var(--g1),var(--g2));border-radius:50%;border:3px solid var(--bg);}
+.tl-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:4px;}
+.tl-logo{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.78rem;color:#fff;flex-shrink:0;}
+.tl-item h4{font-size:.95rem;}
+.tl-item .org{color:var(--g2);font-size:.8rem;}
+.tl-item .meta{color:var(--text-dim);font-size:.74rem;}
+.tl-item p{color:var(--text-dim);font-size:.85rem;margin-top:6px;}
+.tl-tools{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;}
+.tl-toggle{color:var(--g3);font-size:.78rem;cursor:pointer;font-weight:600;}
+.tl-details{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.8rem;color:var(--text-dim);}
+.tl-details ul{margin:8px 0 0 18px;}
+.tag{background:var(--bg-alt);border:1px solid var(--border);font-size:.68rem;padding:3px 8px;border-radius:6px;color:var(--text-dim);}
+
+#projects{background:var(--bg-alt);}
+.filters{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-bottom:30px;}
+.filter-btn{border:1px solid var(--border);background:transparent;color:var(--text-dim);padding:7px 15px;border-radius:20px;font-size:.8rem;cursor:pointer;transition:.2s ease;}
+.filter-btn.active{background:linear-gradient(120deg,var(--g1),var(--g2));color:#fff;border-color:transparent;}
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+.proj-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:transform .12s ease-out,border-color .3s ease;will-change:transform;}
+.proj-card:hover{border-color:var(--g1);}
+.proj-thumb{height:170px;background:linear-gradient(135deg,#0f2238,#08131f);overflow:hidden;}
+.proj-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease;}
+.proj-card:hover .proj-thumb img{transform:scale(1.04);}
+.proj-body{padding:16px;}
+.proj-body h4{font-size:.94rem;margin-bottom:5px;}
+.proj-body p{font-size:.8rem;color:var(--text-dim);margin-bottom:8px;}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px;}
+.proj-links{display:flex;gap:14px;font-size:.78rem;color:var(--g2);margin-top:8px;font-weight:600;}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;}
+.plain-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;transition:transform .25s ease,border-color .25s ease;}
+.plain-card:hover{transform:translateY(-3px);border-color:var(--g1);}
+.plain-card h4{font-size:.9rem;}
+.plain-card .org{color:var(--g2);font-size:.78rem;margin:2px 0 8px;}
+.plain-card ul{margin-left:16px;color:var(--text-dim);font-size:.76rem;}
+.cert-img-wrap{width:100%;height:110px;border-radius:8px;overflow:hidden;margin-bottom:10px;background:var(--bg-alt);border:1px solid var(--border);}
+.cert-img-wrap img{width:100%;height:100%;object-fit:cover;display:block;}
+
+#connect{background:var(--bg-alt);text-align:center;}
+.connect-icons{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:30px 0 36px;}
+.connect-icons a{width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;}
+.connect-icons a:nth-child(1){background:linear-gradient(135deg,#333,#111);}
+.connect-icons a:nth-child(2){background:linear-gradient(135deg,#0077b5,#004a75);}
+.connect-icons a:nth-child(3){background:linear-gradient(135deg,#25d366,#128c7e);}
+.connect-icons a:nth-child(4){background:linear-gradient(135deg,#ea4335,#c5221f);}
+.connect-icons a:hover{transform:translateY(-6px) scale(1.08);}
+.connect-icons svg{width:26px;height:26px;fill:#fff;}
+.contact-mini{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;color:var(--text-dim);font-size:.85rem;margin-bottom:10px;}
+
+footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color:var(--text-dim);font-size:.78rem;}
+footer .f-links{display:flex;gap:16px;justify-content:center;margin-bottom:8px;flex-wrap:wrap;}
+
+@media(max-width:560px){.hero-text h1{font-size:2.1rem;}}
+
+/* ===== Additions and fixes on top of the example style ===== */
+html{scroll-padding-top:72px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--g2);outline-offset:3px}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));z-index:120}
+.menu-btn{display:none;width:40px;height:40px;border:1px solid var(--border);border-radius:10px;background:var(--card);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.menu-btn span{width:18px;height:2px;background:#fff;border-radius:2px}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(600px circle at var(--mx,50%) var(--my,50%),rgba(6,182,212,.16),transparent 60%);pointer-events:none}
+.hero-stats{display:flex;gap:30px;margin-top:28px;flex-wrap:wrap}
+.stat-num{font-size:1.7rem;font-weight:800;display:block;line-height:1.2}
+.stat-label{font-size:.72rem;color:var(--text-dim)}
+.radar-svg{max-width:540px;overflow:visible}
+.skill-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:36px}
+.skill-group{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+.skill-group h4{font-size:.85rem;margin-bottom:10px;color:var(--g3)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--bg-alt);border:1px solid var(--border);border-radius:20px;padding:4px 11px;font-size:.76rem}
+.tl-logo{position:relative;overflow:hidden}
+.tl-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:5px}
+button.tl-toggle{background:none;border:0;font-family:inherit;padding:0}
+.proj-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.proj-thumb{height:190px;cursor:pointer;position:relative}
+.proj-thumb::after{content:"View case study";position:absolute;right:12px;bottom:12px;background:rgba(6,18,31,.85);border:1px solid var(--border);padding:5px 10px;border-radius:8px;font-size:.7rem;opacity:0;transform:translateY(5px);transition:.25s}
+.proj-card:hover .proj-thumb::after{opacity:1;transform:none}
+.project-meta{display:flex;justify-content:space-between;font-size:.72rem;color:var(--text-dim);margin-bottom:6px}
+.project-count{color:var(--g3)}
+.proj-links a{cursor:pointer}
+.contact-mini a:hover{color:#fff}
+#progress+header .cta-btn{animation:none}
+/* Cards: reveal uses the "translate" property so it never fights with hover/tilt "transform" */
+.spot{position:relative}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(320px circle at var(--x,50%) var(--y,50%),rgba(20,184,166,.12),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.spot:hover::after{opacity:1}
+.reveal{transform:none;opacity:0;translate:0 22px;transition:opacity .7s ease var(--d,0s),translate .7s ease var(--d,0s),transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.reveal.visible{opacity:1;translate:0 0}
+.proj-card.reveal{transition:opacity .7s ease var(--d,0s),translate .7s ease var(--d,0s),transform .12s ease-out,border-color .3s ease}
+/* Case study modal */
+.case-block{margin-bottom:18px}
+.case-block h5,.stages-title{font-size:.78rem;color:var(--g2);margin-bottom:6px}
+.case-block p,.case-block li{font-size:.88rem;color:var(--text-dim)}
+.case-block ul{margin-left:18px}
+.stage-no{color:var(--g3);margin-right:4px}
+body.modal-open{overflow:hidden}
+/* REPORT MODAL */
+  .report-modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:100;overflow-y:auto;padding:40px 16px;}
+  .report-modal.open{display:block;}
+  .report-modal-inner{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:30px;position:relative;}
+  .report-close{position:absolute;top:16px;right:16px;background:transparent;border:1px solid var(--border);color:var(--text);width:32px;height:32px;border-radius:8px;cursor:pointer;font-size:1rem;}
+  .report-modal-inner h3{margin-bottom:20px;font-size:1.3rem;}
+  .report-stage{margin-bottom:26px;}
+  .report-stage img{width:100%;border-radius:8px;border:1px solid var(--border);margin-bottom:10px;cursor:zoom-in;transition:transform .25s ease,border-color .25s ease;}
+  .report-stage img:hover{transform:translateY(-2px);border-color:rgba(59,130,246,.45);}
+  .report-stage p{color:var(--text-dim);font-size:.88rem;}
+
+  /* IMAGE VIEWER */
+  .image-viewer{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:200;backdrop-filter:blur(8px);}
+  .image-viewer.open{display:flex;align-items:center;justify-content:center;}
+  .viewer-frame{position:relative;max-width:92vw;max-height:92vh;box-shadow:0 24px 80px rgba(0,0,0,.45);}
+  .viewer-image{max-width:92vw;max-height:80vh;touch-action:none;cursor:grab;}
+  .viewer-image.dragging{cursor:grabbing;}
+  .viewer-tools{position:absolute;top:-46px;left:0;display:flex;gap:8px;}
+  .viewer-tools button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;width:34px;height:34px;border-radius:8px;cursor:pointer;}
+  .viewer-close{position:absolute;top:-46px;right:0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;width:34px;height:34px;border-radius:8px;cursor:pointer;}
+  .viewer-caption{color:#dbe3f3;text-align:center;font-size:.85rem;margin-top:10px;}
+
+  
+@media(max-width:800px){.menu-btn{display:flex}.nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:16px;padding:18px 22px;background:rgba(6,18,31,.97);border-bottom:1px solid var(--border)}}
+@media(max-width:700px){.hero-photo{margin:0 auto}}
+@media(max-width:480px){.cta-btn{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;translate:none}.radar-fill{stroke-dashoffset:0}}
+/* CONTACT */
+  .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;}
+  .contact-info{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;}
+  .contact-info:hover{transform:translateY(-4px);border-color:rgba(59,130,246,.35);}
+  .contact-row{display:flex;gap:12px;align-items:center;margin-bottom:16px;font-size:.88rem;}
+  .contact-row .ic{font-size:1.1rem;width:22px;text-align:center;}
+  .contact-row a{transition:color .2s ease;}
+  .contact-row a:hover{color:var(--accent-bright);}
+  form{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px;display:grid;gap:12px;transition:transform .25s ease,border-color .25s ease;}
+  form:hover{transform:translateY(-4px);border-color:rgba(59,130,246,.3);}
+  input,textarea{background:var(--bg-alt);border:1px solid var(--border);border-radius:6px;padding:10px 12px;color:var(--text);font-family:inherit;font-size:.88rem;}
+  textarea{resize:vertical;min-height:90px;}
+  .form-status{min-height:20px;font-size:.8rem;color:var(--text-dim);}
+  .form-status.success{color:#6ee7b7;}
+  .form-status.error{color:#fda4af;}
+  form .btn-primary:disabled{opacity:.65;cursor:not-allowed;}
+  @media(max-width:760px){.contact-grid{grid-template-columns:1fr;}}
+
+  
+#connect{text-align:left}
+.contact-row{transition:.2s}
+.contact-row:hover,.contact-row:hover a{color:var(--g1);font-weight:700}
+.contact-info .connect-icons{justify-content:flex-start;margin:20px 0 0;gap:12px}
+.contact-info .connect-icons a{width:46px;height:46px}
+.contact-info .connect-icons svg{width:21px;height:21px}
+input:focus,textarea:focus{outline:none;border-color:var(--g1);box-shadow:0 0 0 3px rgba(6,182,212,.15)}
+.hp{display:none}
+.hero-photo{transition:transform .15s ease-out;will-change:transform}
+.info-card .ic{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border:1.5px solid transparent;border-radius:10px;margin-bottom:8px;transition:.25s}
+.info-card:hover .ic{border-color:var(--g1);background:rgba(6,182,212,.1);box-shadow:0 0 0 3px rgba(6,182,212,.12)}
+.radar-wrap{position:relative}
+.sk{cursor:pointer;outline:none}
+.sk .dot{transform-box:fill-box;transform-origin:center;transition:transform .2s}
+.sk:hover .dot,.sk.on .dot{transform:scale(1.9);fill:var(--g3)}
+.skill-tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--g1);border-radius:10px;padding:8px 12px;font-size:.8rem;opacity:0;transform:translate(-50%,-125%);transition:opacity .15s;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.4);z-index:5}
+.skill-tip.show{opacity:1}
+.skill-tip b{display:block}
+.skill-tip .bar{height:4px;border-radius:4px;background:var(--border);margin-top:6px;overflow:hidden}
+.skill-tip .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--g1),var(--g2))}
+.timeline{padding-left:42px}
+.tl-item::before{display:none}
+.tl-node{position:absolute;left:-63px;top:14px;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.72rem;color:#fff;border:3px solid var(--bg);overflow:hidden;transition:box-shadow .25s,transform .25s}
+.tl-node img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:4px}
+.tl-item:hover .tl-node{box-shadow:0 0 0 4px rgba(6,182,212,.35);transform:scale(1.08)}
+.tl-label{font-size:.74rem;color:var(--g1);font-weight:700;margin:10px 0 6px}
+@media(max-width:560px){.timeline{padding-left:34px}.tl-node{left:-53px;width:34px;height:34px}}
+.stage-points{margin:6px 0 0 18px;color:var(--text-dim);font-size:.86rem}
+.stage-points li{margin-bottom:4px}
+.proj-thumb video{width:100%;height:100%;object-fit:cover;display:block}
+.report-stage.text-only{border-left:3px solid var(--g1);padding-left:14px;margin-bottom:18px}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header>
+  <nav>
+    <a class="logo gradient-text" href="#top">{ AmrG }</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#education">Education</a><a href="#connect">Contact</a>
+    </div>
+    <a class="cta-btn" href="#connect">Get In Touch</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <canvas id="bgCanvas"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="hi">Hi, I am</div>
+      <h1>Amr <span class="gradient-text">Galal</span></h1>
+      <div class="role-line gradient-text" id="roleLine"></div>
+      <div class="location">Based in Cairo, Egypt</div>
+      <p class="bio">Data Analyst with 5+ years in Training &amp; Development. I turn operational data into Power BI and Tableau dashboards that help teams make better decisions.</p>
+      <div class="socials" id="heroSocials"></div>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#projects">View My Work →</a>
+        <a class="btn-outline" href="Amr_Galal_Data_Analyst_CV.pdf" download>Resume ⬇</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num gradient-text" data-to="5" data-suffix="+">0</span><span class="stat-label">Years in Training &amp; Development</span></div>
+        <div class="stat"><span class="stat-num gradient-text" id="statProjects" data-suffix="">0</span><span class="stat-label">Portfolio projects</span></div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="Amr Galal.jpeg" alt="Amr Galal">
+      <div class="badge">Open to Work</div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+<h2><span class="gradient-text">About</span> Me</h2>
+
+<p class="lead">Turning data into decisions people can act on.</p>
+
+<div class="about-grid">
+  <div class="about-text">
+
+    <p>
+      I'm a <strong>Data Analyst</strong> skilled in Excel, Power BI,
+      Power Query, DAX and Tableau, with experience in SQL.
+      I turn raw data into dashboards, reports and actionable insights.
+    </p><br>
+
+    <p>
+      I bring <strong>5+ years of Training &amp; Development experience</strong>
+      in the telecom and BPO industry, currently managing a team of seven
+      trainers and supporting training operations across 18 client accounts.
+    </p><br>
+
+    <p>
+      My role involves analyzing historical and current performance data,
+      identifying operational gaps, building performance reports and
+      developing data-driven training and coaching plans to improve results.
+    </p><br>
+
+    <p>
+      Alongside my professional role, I've completed
+      <strong>five paid freelance analytics projects</strong>,
+      helping clients understand performance and make better business decisions.
+    </p><br>
+
+    <p>
+      I'm looking for a <strong>Data Analyst</strong> opportunity where I can
+      combine analytical skills with real business and operational experience.
+    </p>
+
+  </div>
+
+  <div class="info-cards" id="infoCards"></div>
+</div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills &amp; <span class="gradient-text">Expertise</span></h2>
+    <p class="lead">The tools I use to take data from raw to decision-ready. Hover or tap a skill to see my level.</p>
+    <div class="radar-wrap"><div class="skill-tip" id="skillTip"></div><svg id="radar" class="radar-svg" viewBox="-20 -10 520 500" role="img" aria-label="Skills radar chart"></svg></div>
+    <div class="skill-groups" id="skillGroups"></div>
+  </div>
+</section>
+
+<section id="experience" style="background:var(--bg-alt)">
+  <div class="wrap">
+    <h2>Professional <span class="gradient-text">Journey</span></h2>
+    <p class="lead">My work experience and the training that built my analytics skills.</p>
+    <div class="timeline" id="timeline"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Featured <span class="gradient-text">Projects</span></h2>
+    <p class="lead">From raw data to business-ready insights. Open a case study to see the full workflow.</p>
+    <div class="filters" id="filters"></div>
+    <div class="proj-grid" id="projGrid"></div>
+  </div>
+</section>
+
+<section id="education" style="background:var(--bg-alt)">
+  <div class="wrap">
+    <h2>Education</h2>
+    <p class="lead">Academic background behind my structured, evidence-based approach.</p>
+    <div class="card-grid" id="eduGrid"></div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <h2>Professional <span class="gradient-text">Certifications</span></h2>
+    <p class="lead">Selected certifications and continuous learning.</p>
+    <div class="card-grid" id="certGrid"></div>
+  </div>
+</section>
+
+<section id="connect"><div class="wrap">
+  <div style="text-align:center"><h2 class="gradient-text" style="display:inline-block">Let's Connect</h2><p class="lead">Open to Data Analyst opportunities. Send a message or reach out on any platform.</p></div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h4 style="margin-bottom:16px">Get in touch</h4>
+      <div class="contact-row"><span class="ic">✉️</span><a href="mailto:Amrrgallall@gmail.com">Amrrgallall@gmail.com</a></div>
+      <div class="contact-row"><span class="ic">📞</span><a href="https://wa.me/201140401609" target="_blank" rel="noopener noreferrer">+20 114 040 1609</a></div>
+      <div class="contact-row"><span class="ic">📍</span><span>Cairo, Egypt</span></div>
+      <div class="connect-icons" id="connectIcons"></div>
+    </div>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="your@email.com" required>
+      <input type="text" name="subject" placeholder="Subject" required>
+      <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
+      <div id="formStatus" class="form-status" aria-live="polite"></div>
+      <button class="btn-primary" id="sendBtn" type="submit" style="border:none;cursor:pointer">Send Message →</button>
+    </form>
+  </div>
+</div></section>
+
+<footer>
+  <div class="f-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#connect">Contact</a></div>
+  © 2026 Amr Galal. All rights reserved.
+</footer>
+
+<div id="reportModal" class="report-modal">
+  <div class="report-modal-inner">
+    <button class="report-close" onclick="closeReport()">✕</button>
+    <h3 id="reportTitle"></h3>
+    <div id="reportStages"></div>
+  </div>
+</div>
+<div id="imageViewer" class="image-viewer" aria-hidden="true">
+  <div class="viewer-frame">
+    <div class="viewer-tools" aria-label="Image zoom controls">
+      <button type="button" onclick="zoomViewer(.25)" title="Zoom in">+</button>
+      <button type="button" onclick="zoomViewer(-.25)" title="Zoom out">−</button>
+      <button type="button" onclick="resetViewer()" title="Reset zoom">100%</button>
+    </div>
+    <button class="viewer-close" type="button" onclick="closeImageViewer()" aria-label="Close image viewer">✕</button>
+    <img id="viewerImage" class="viewer-image" alt="Expanded project image">
+    <div id="viewerCaption" class="viewer-caption"></div>
+  </div>
+</div>
+
+
+<script>
+/* ===================== EDIT HERE: your data =====================
+   Everything under the "RENDER" line only displays this data.
+   Images: file names must match exactly. To keep images in a folder, set IMG_BASE = "images/". */
+const IMG_BASE="";
+const img=n=>IMG_BASE+encodeURI(n);
+const ICONS={"github": "M12 .5C5.65.5.5 5.67.5 12c0 5.09 3.29 9.4 7.86 10.93.57.11.78-.25.78-.56 0-.27-.01-1.18-.02-2.14-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.28 1.2-3.08-.12-.29-.52-1.46.11-3.04 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.58.23 2.75.11 3.04.75.8 1.2 1.82 1.2 3.08 0 4.43-2.7 5.4-5.27 5.68.41.35.78 1.04.78 2.1 0 1.52-.01 2.74-.01 3.11 0 .31.2.68.79.56C20.22 21.4 23.5 17.09 23.5 12 23.5 5.67 18.35.5 12 .5Z", "linkedin": "M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5ZM3 9h4v12H3V9Zm7 0h3.83v1.64h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.61c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97V21h-4V9Z", "whatsapp": "M20.52 3.48A11.77 11.77 0 0 0 12.06.01 11.95 11.95 0 0 0 1.67 17.78L.02 23.98l6.36-1.62A11.95 11.95 0 0 0 12 24h.01A11.98 11.98 0 0 0 20.52 3.48ZM12 21.82h-.01a9.75 9.75 0 0 1-4.97-1.37l-.36-.21-3.77.96 1.01-3.67-.23-.38a9.75 9.75 0 1 1 8.33 4.67Zm5.67-7.31c-.31-.16-1.84-.91-2.13-1.02-.29-.11-.5-.16-.71.16-.21.31-.81 1.02-.99 1.23-.18.21-.36.23-.67.08-.31-.16-1.3-.48-2.48-1.53-.92-.82-1.54-1.83-1.72-2.14-.18-.31-.02-.48.13-.63.14-.14.31-.36.47-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.33-.26-.63-.52-.54-.71-.55-.18-.01-.39-.01-.6-.01s-.55.08-.83.39c-.29.31-1.09 1.06-1.09 2.59s1.12 3.01 1.27 3.22c.16.21 2.2 3.36 5.34 4.7.75.32 1.33.51 1.78.65.75.24 1.43.21 1.97.13.6-.09 1.84-.75 2.1-1.48.26-.73.26-1.36.18-1.48-.08-.13-.29-.21-.6-.37Z", "email": "M20.5 3h-17A2.5 2.5 0 0 0 1 5.5v13A2.5 2.5 0 0 0 3.5 21h17a2.5 2.5 0 0 0 2.5-2.5v-13A2.5 2.5 0 0 0 20.5 3ZM20 6.2v11.3c0 .28-.22.5-.5.5h-2V8.25l-5.5 4.13L6.5 8.25V18h-2c-.28 0-.5-.22-.5-.5V6.2l7.5 5.63L20 6.2Z"};
+const LINKS={github:"https://github.com/AmrGalal",linkedin:"https://www.linkedin.com/in/amr-galal-b03649271/",whatsapp:"https://wa.me/201140401609",email:"mailto:Amrrgallall@gmail.com"};
+const roles=["Data Analyst","Power BI & Tableau Dashboards","Business Intelligence Analyst","Training & Performance Analytics"];
+const infoCardsData=[
+  {icon:"📊",title:"Business Intelligence",desc:"Dashboards that turn raw data into decisions."},
+  {icon:"📈",title:"Power BI & Tableau",desc:"Interactive reports and visual storytelling."},
+  {icon:"🧮",title:"Excel & Power Query",desc:"Data cleaning, PivotTables and reporting."},
+  {icon:"🎓",title:"Training Analytics",desc:"Performance and KPI reporting from 5+ years in T&D."},
+  {icon:"🧩",title:"Problem Solver",desc:"Breaking complex problems into clear steps."},
+  {icon:"🤝",title:"Collaboration",desc:"Leading seven trainers and working with stakeholders."}
+];
+/* Radar values are honest self-ratings: change them here if your level changes. */
+const skillsData=[
+  {label:"Data Visualization",value:85},{label:"Power BI",value:90},{label:"Excel",value:90},{label:"Power Query",value:88},
+  {label:"SQL",value:70},{label:"Python",value:60},{label:"Tableau",value:70},{label:"DAX",value:85}
+];
+const skillGroups=[
+  {title:"Advanced",items:["Excel","Power BI","Power Query","DAX"]},
+  {title:"Intermediate",items:["SQL","Python","Tableau"]},
+  {title:"Applied in my projects",items:["Data Cleaning","Data Modeling","KPI Reporting","Dashboard Design","Business Analysis"]}
+];
+const workData=[
+  {
+    title:"Training Team Leader",
+    org:"BDO Esnad",
+    meta:"2025 – Present · Cairo, Egypt",
+    logo:"BE",
+    color:"linear-gradient(135deg,#06b6d4,#14b8a6)",
+
+    desc:"Manage and develop training operations, leading a team of seven trainers across 18 client accounts. Use historical and current performance data to identify gaps, improve operational results and support business decisions.",
+
+    tools:["Excel","Power BI","Google Sheets"],
+
+    achievements:[
+      "Analyze historical and current performance data to identify trends, recurring issues and improvement opportunities",
+      "Design data-driven training and coaching programs based on KPI analysis, performance gaps and root causes",
+      "Own daily, weekly and monthly reporting, tracking training performance and operational KPIs across client accounts",
+      "Develop dashboards, trackers and reporting systems to monitor results and support management decisions",
+      "Lead trainer performance reviews and improvement plans, using data to measure progress and training impact",
+      "Support 5 new account launches through training plans, materials, agent assessments and performance follow-up"
+    ]
+  }
+];
+const learningData = [
+  {title:"Data Analysis & BI Track",org:"DEPI (Digital Egypt Pioneers Initiative)",meta:"2026 · Egypt",
+   logo:"D", logoImg:"logo-depi.png", color:"linear-gradient(135deg,#3b82f6,#22d3ee)",
+   desc:"Practical training in data analysis and business intelligence, covering dashboarding, reporting, data modeling, and data-driven decision making.",
+   tools:["Excel","Power BI","DAX","Tableau","Python","SQL"],
+   achievements:[
+     "Built end-to-end BI dashboards from raw data to executive-ready reports",
+     "Applied data modeling and DAX for accurate, scalable calculations",
+     "Practiced translating business questions into analytical solutions",
+     "Worked on real business datasets to simulate workplace BI tasks"
+   ]},
+  {title:"Microsoft Data Analyst",org:"Coursera · Microsoft",meta:"2025",
+   logo:"MS", logoImg:"logo-microsoft.png", color:"linear-gradient(135deg,#2563eb,#38bdf8)",
+   desc:"Professional learning focused on the Microsoft data analyst workflow, analytics tools, and practical data analysis skills.",
+   tools:["Excel","Power BI","SQL Basics"],
+   achievements:[
+     "Strengthened practical data analysis and visualization skills",
+     "Worked with analytical workflows aligned with business reporting needs",
+     "Expanded knowledge of Microsoft-focused data analyst practices",
+     "Practiced structuring reports for non-technical stakeholders"
+   ]},
+  {title:"Data Analysis Fundamentals",org:"DataCamp",meta:"2025",
+   logo:"DC", logoImg:"logo-datacamp.png", color:"linear-gradient(135deg,#16a34a,#4ade80)",
+   desc:"Foundational learning in data analysis concepts, data cleaning, exploratory analysis, and SQL.",
+   tools:["Python","Pandas","SQL"],
+   achievements:[
+     "Cleaned and structured datasets for analysis",
+     "Performed exploratory data analysis to uncover patterns and trends",
+     "Wrote SQL queries to extract and aggregate data",
+     "Practiced writing reusable queries for recurring analysis tasks"
+   ]},
+  {title:"Data Analyst Professional Certificate",org:"Udemy",meta:"2025",
+   logo:"U", logoImg:"logo-udemy.png", color:"linear-gradient(135deg,#e5b13a,#fbbf24)",
+   desc:"Professional learning covering the data analysis workflow from raw data to actionable insights.",
+   tools:["Power BI","Power Query","DAX"],
+   achievements:[
+     "Designed interactive dashboards for business reporting",
+     "Used Power Query for data cleaning and transformation",
+     "Focused on presenting insights in a clear, decision-oriented format",
+     "Built the first full end-to-end dashboard from scratch"
+   ]}
+];
+
+
+const timelineData=[...workData,...learningData];
+const filterLabels={powerbi:"Power BI",tableau:"Tableau",excel:"Excel"};
+/* Optional per project (add inside projectsData): problem:"...", approach:["..."], insights:["..."], impact:"...",
+   links:[{label:"Tableau Public",url:"..."}]. Use cats:["tableau"] for Tableau projects. Empty fields are hidden. */
+const projectsData = [
+    {  {
+    title: "HR Attrition Analytics Dashboard",
+    desc: "Power BI dashboard that analyzes attrition in a company of 1,470 employees: who leaves, which roles and working conditions are linked to leaving, and what HR can do about it.",
+    video: "hr-demo.mp4",
+    cats: ["powerbi"],
+    toolTags: ["Power BI", "Power Query", "DAX"],
+    conceptTags: ["HR Analytics", "Attrition Analysis", "Data Modeling", "KPI Reporting", "Executive Reporting"],
+    problem: "Employee turnover is costly. Every exit means lost knowledge, hiring time and training time. This company has 1,470 employees and lost 237 of them, an attrition rate of 16.1%. HR needs to know where people leave and which working conditions are linked to leaving.",
+    approach: [
+      "Cleaned and prepared the employee data in Power Query",
+      "Built a data model so every page filters from the same relationships",
+      "Wrote DAX measures for headcount, attrition rate, retention rate and rating gaps",
+      "Designed pages that move from workforce overview, to attrition drivers, to performance, to executive insights"
+    ],
+    insights: [
+      "237 of 1,470 employees left: an attrition rate of 16.1% and a retention rate of 83.9%.",
+      "Sales Representative, Recruiter and Data Scientist are the roles with the highest attrition, followed by Sales Executive.",
+      "Employees who work overtime leave at 30.5%, almost twice the company rate of 16.1%.",
+      "In the frequent-travel group, 36 of 86 employees left (41.86%), about 2.6 times the company rate.",
+      "Employees rate themselves 0.51 points higher than their managers on average (performance alignment of -0.51).",
+      "Technology is the largest part of the workforce, with 45.4% of employee records."
+    ],
+    impact: "Shows HR where turnover is concentrated, so retention actions can target the highest-risk roles and working conditions. Suggested focus: review overtime and heavy business travel, strengthen retention in sales roles, and align manager and employee expectations on performance.",
+    report: [
+      { caption: "Data model", points: [
+        "The model connects the employee data with its supporting tables in one report.",
+        "Relationships are set so one slicer filters every visual the same way.",
+        "A clean model keeps the DAX measures simple and easy to explain."
+      ]},
+      { caption: "Home page", points: [
+        "The entry point of the dashboard: it introduces the report and guides the viewer to each page.",
+        "It shows the scope clearly: attrition in a company of 1,470 employees.",
+        "It sets the context before any numbers appear."
+      ]},
+      { caption: "Workforce overview", points: [
+        "Answers: who works here? The company has 1,470 employees: 1,233 retained and 237 who left.",
+        "KPI cards show the retention rate (83.9%) and the median tenure (4 years), built with DAX measures.",
+        "Technology is the largest part of the workforce, with 45.4% of employee records."
+      ]},
+      { caption: "Attrition analysis", points: [
+        "Answers: how many people leave, and where? 237 employees left, an attrition rate of 16.1%.",
+        "Attrition rate is calculated with DAX and compared by job role, overtime and business travel.",
+        "Sales Representative, Recruiter and Data Scientist have the highest attrition. Overtime employees leave at 30.5%, and in the frequent-travel group 36 of 86 left (41.86%)."
+      ]},
+      { caption: "Performance", points: [
+        "Answers: do employees and managers see performance the same way?",
+        "Compares the self rating with the manager rating.",
+        "Employees rate themselves 0.51 points higher than managers on average (performance alignment of -0.51)."
+      ]},
+      { caption: "Executive insights", points: [
+        "Summarizes the main findings for decision makers on one page.",
+        "Brings the key numbers together: attrition rate of 16.1%, Sales Representative as the highest-attrition role, and the 0.51-point rating gap.",
+        "Supports clear actions: review overtime and business travel, and focus retention efforts on sales roles."
+      ]}
+    ]
+  },
+    ,
+  {
+    title: "AdventureWorks Sales Overview",
+    desc: "An interactive Tableau dashboard analyzing sales performance across products, customers, territories, and time. The project focuses on identifying sales trends, evaluating product performance, and exploring business patterns to support data-driven decision-making.",
+    toolTags: [
+     "Tableau", "Data Visualization", "Sales Analytics",
+    ],
+
+    conceptTags: [
+ "Sales Performance Analysis",
+    "Trend Analysis",
+    "Product Analysis",
+    "Customer Analysis",
+    "Business Intelligence"
+    ],
+
+    cats: ["tableau"],
+    cover: "AW.Cover.png",
+    report: [],
+    links: [
+      {
+        label: "View Dashboard on Tableau Public",
+        url: "https://public.tableau.com/views/AWTableauProject/AdventureWorkSalesOverview"
+      }
+    ]
+  }
+    ,
+  {
+    title: "Global Health & Social Development Analysis",
+
+    desc: "An interactive Tableau dashboard exploring health and social development indicators across countries. The project focuses on cross-country comparison and visual analysis to highlight differences in development outcomes and support a clearer understanding of global development patterns.",
+
+    toolTags: [
+      "Tableau",
+      "Data Visualization",
+      "Data Analysis"
+    ],
+
+    conceptTags: [
+      "Global Health Analysis",
+      "Social Development",
+      "Country Comparison",
+      "Comparative Analysis",
+      "Data Storytelling"
+    ],
+
+    cats: ["tableau"],
+    cats: ["tableau"],
+    cover: "CountryCover.png",
+    report: [],
+
+    links: [
+      {
+        label: "View Dashboard on Tableau Public",
+        url: "https://public.tableau.com/views/AmrGalalGlobalHealthTableauTask_/01HealthandSocialDevelopment?:language=en-US"
+      }
+    ]
+  }
+  ,
+{
+    title: "Country Data Comparison Analysis",
+    desc: "Interactive Power BI report comparing country-level indicators, with analysis of health, social development, and economic performance.",
+    toolTags: ["Power BI", "Power Query", "DAX"],
+    conceptTags: [
+      "Data Modeling",
+      "Business Intelligence",
+      "Comparative Analysis",
+      "Data Visualization",
+      "KPI Reporting"
+    ],
+    cats: ["powerbi"],
+    cover: "Country Data Comparison Analysis.png",
+    stageCount: 9,
+    report: [
+      {
+        img: "project3-stage1.png.jpeg",
+        caption: "Stage 1: Initial dashboard and report setup."
+      },
+      {
+        img: "Picture13 Data .png",
+        caption: "Stage 2: Preparing the source data for analysis."
+      },
+      {
+        img: "Project3 Data Modelpng.png",
+        caption: "Stage 3: Data model and relationships."
+      },
+      {
+        img: "project3-stage2.png.png",
+        caption: "Stage 4: Executive overview."
+      },
+      {
+        img: "project3-stage3.png.png",
+        caption: "Stage 5: Health and social development analysis."
+      },
+      {
+        img: "project3-stage4.png",
+        caption: "Stage 6: Health and social development tooltip."
+      },
+      {
+        img: "project3-stage5.png",
+        caption: "Stage 7: Economic performance analysis."
+      },
+      {
+        img: "project3-stage6.png",
+        caption: "Stage 8: Country details."
+      },
+      {
+        img: "project3-stage7.png",
+        caption: "Stage 9: Interactive tooltip."
+      }
+    ]
+  },
+  {
+    title: "Superstore Sales Analysis",
+    desc: "Interactive Power BI analysis of Superstore sales performance, covering data preparation, data modeling, executive reporting, sales trends, and profitability insights.",
+    toolTags: ["Power BI", "Power Query", "DAX"],
+    conceptTags: [
+      "Data Modeling",
+      "Business Intelligence",
+      "Data Visualization",
+      "Executive Reporting"
+    ],
+    cats: ["powerbi"],
+    cover: "superstore-dashboard.png",
+    stageCount: 10,
+    report: [
+      {
+        img: "project1-stage1.png.jpeg",
+        caption: "Stage 1: Initial dashboard and report setup."
+      },
+      {
+        img: "project1-stage2.png.jpeg",
+        caption: "Stage 2: Report structure and visual layout."
+      },
+      {
+        img: "project1-stage3.png.jpeg",
+        caption: "Stage 3: Preparing the source data for analysis."
+      },
+      {
+        img: "Data Modeling.jpeg",
+        caption: "Stage 4: Data modeling and relationships."
+      },
+      {
+        img: "project1-stage4.png.jpeg",
+        caption: "Stage 5: Executive overview."
+      },
+      {
+        img: "project1-stage5.png.jpeg",
+        caption: "Stage 6: Executive performance analysis."
+      },
+      {
+        img: "project1-stage6.png.jpeg",
+        caption: "Stage 7: Sales trends and growth analysis."
+      },
+      {
+        img: "project1-stage7.png.jpeg",
+        caption: "Stage 8: Profitability and product analysis."
+      },
+      {
+        img: "project1-stage8.png.jpeg",
+        caption: "Stage 9: Returns analysis."
+      },
+      {
+        img: "project1-stage9.png.jpeg",
+        caption: "Stage 10: Sales team analysis."
+      }
+    ]
+  },
+
+  
+
+  {
+    title: "Sales Analysis in Excel",
+    desc: "Sales analysis built in Excel using PivotTables, PowerPivot, and data modeling to transform raw sales data into an interactive business report.",
+    toolTags: ["Excel", "PowerPivot", "PivotTables"],
+    conceptTags: [
+      "Data Analysis",
+      "Data Modeling",
+      "Business Reporting"
+    ],
+    cats: ["excel"],
+    cover: "project2-stage1.png.jpeg",
+    stageCount: 3,
+    report: [
+      {
+        img: "project2-stage1.png.jpeg",
+        caption: "Stage 1: Dashboard."
+      },
+      {
+        img: "project2-stage2.png.jpeg",
+        caption: "Stage 2: Data analysis using PivotTables and business summaries."
+      },
+      {
+        img: "project2-stage3.png.jpeg",
+        caption: "Stage 3: Final analysis and reporting output."
+        },
+      {
+        img: "project2-stage4.png.jpeg",
+        caption: "Stage 3: Pivot table & charts."
+      }
+    ]
+  }
+];
+
+
+/* Education */
+const eduData = [
+  {
+    title: "Bachelor of Law",
+    org: "Helwan University",
+    meta: "2018 – 2022 · Cairo, Egypt",
+    points: [
+      "Legal research and evidence-based analytical writing",
+      "Critical thinking and structured problem-solving",
+      "Attention to detail when reviewing complex documents",
+      "Applying a structured, evidence-based approach to analysis"
+    ]
+  }
+];
+
+
+/* Certifications */
+const certData = [
+  {
+    img: "cert-depi.jpg",
+    title: "Data Analyst Track",
+    org: "DEPI · Digital Egypt Pioneers Initiative · 2026",
+    points: [
+      "Learned Excel, Power BI and advanced Power BI: dashboards, data modeling and DAX",
+      "Used Tableau for visual analysis and storytelling",
+      "Worked with Python and SQL on analytical case studies"
+    ]
+  },
+  {
+    img: "cert-datacamp.jpg",
+    title: "Data Analyst Career Track",
+    org: "DataCamp",
+    points: [
+      "Practiced data cleaning and exploratory data analysis",
+      "Studied SQL fundamentals and statistical concepts",
+      "Built foundational Python skills for data analysis"
+    ]
+  },
+  {
+    img: "cert-microsoft.jpg",
+    title: "Microsoft Data Analyst",
+    org: "Coursera · Microsoft",
+    points: [
+      "Studied data analysis workflows and reporting",
+      "Practiced Power BI data visualization",
+      "Developed business-focused analytical skills"
+    ]
+  }
+];
+
+
+certData.push(
+ {img:"cert-datacamp-sql.jpg",title:"Introduction to SQL",org:"DataCamp",points:["Wrote SELECT queries to retrieve data from relational tables","Filtered rows with WHERE and combined conditions","Sorted and grouped results with ORDER BY and GROUP BY","Summarized data with COUNT, SUM and AVG"]},
+ {img:"cert-business-english.jpg",title:"Business English",org:"DEPI · Digital Egypt Pioneers Initiative",points:["Practiced professional English for workplace communication","Improved writing for emails and reports","Built confidence for meetings and presentations"]}
+);
+/* ---------- Case study modal ---------- */
+function openReport(i){
+  const p=projectsData[i];
+  const block=(t,h)=>h?`<div class="case-block"><h5>${t}</h5>${h}</div>`:"";
+  const list=a=>a&&a.length?`<ul>${a.map(x=>`<li>${x}</li>`).join("")}</ul>`:"";
+  document.getElementById("reportTitle").textContent=p.title;
+  document.getElementById("reportStages").innerHTML=
+    (p.video?`<video controls playsinline preload="metadata" src="${img(p.video)}#t=0.1" style="width:100%;border-radius:12px;margin-bottom:18px;background:#000"></video>`:"")+
+    block("Business problem",p.problem?`<p>${p.problem}</p>`:"")+block("Approach",list(p.approach))+
+    block("Key insights",list(p.insights))+block("Impact",p.impact?`<p>${p.impact}</p>`:"")+
+    (p.report&&p.report.length?`<h5 class="stages-title">${p.video?"Page-by-page explanation":"Project walkthrough"}</h5>`:"")+
+    (p.report||[]).map((s,n)=>{const cap=s.caption.replace(/^Stage \d+:\s*/,"");
+      return `<div class="report-stage${s.img?"":" text-only"}">${s.img?`<img src="${img(s.img)}" alt="${cap}" loading="lazy" onclick="openImageViewer(this.src,this.alt)">`:""}<p><b class="stage-no">${p.video?"Page ":"Stage "}${n+1}</b> ${cap}</p>${s.points?`<ol class="stage-points">${s.points.map(x=>`<li>${x}</li>`).join("")}</ol>`:""}</div>`;}).join("");
+  document.getElementById("reportModal").classList.add("open");
+  document.body.classList.add("modal-open");
+}
+function closeReport(){
+  document.querySelectorAll("#reportStages video").forEach(v=>v.pause());
+  document.getElementById("reportModal").classList.remove("open");
+  document.body.classList.remove("modal-open");
+}
+document.getElementById("reportModal").addEventListener("click",e=>{if(e.target.id==="reportModal")closeReport();});
+/* ---------- IMAGE VIEWER ---------- */
+let viewerScale=1, viewerX=0, viewerY=0, dragging=false, dragStartX=0, dragStartY=0;
+const viewer=document.getElementById('imageViewer');
+const viewerImg=document.getElementById('viewerImage');
+const viewerCaption=document.getElementById('viewerCaption');
+function updateViewer(){
+  viewerImg.style.transform=`translate(${viewerX}px,${viewerY}px) scale(${viewerScale})`;
+}
+function resetViewer(){viewerScale=1;viewerX=0;viewerY=0;updateViewer();}
+function zoomViewer(amount){viewerScale=Math.min(4,Math.max(.5,viewerScale+amount));updateViewer();}
+function openImageViewer(src,caption){
+  viewerImg.src=src;
+  viewerCaption.textContent=caption||'';
+  resetViewer();
+  viewer.classList.add('open');
+  document.body.classList.add('viewer-open');
+}
+function closeImageViewer(){
+  viewer.classList.remove('open');
+  document.body.classList.remove('viewer-open');
+  viewerImg.classList.remove('dragging');
+  dragging=false;
+}
+viewer?.addEventListener('click',e=>{if(e.target===viewer)closeImageViewer();});
+viewerImg?.addEventListener('wheel',e=>{e.preventDefault();zoomViewer(e.deltaY<0?.2:-.2);},{passive:false});
+viewerImg?.addEventListener('pointerdown',e=>{
+  dragging=true; dragStartX=e.clientX-viewerX; dragStartY=e.clientY-viewerY; viewerImg.setPointerCapture(e.pointerId); viewerImg.classList.add('dragging');
+});
+viewerImg?.addEventListener('pointermove',e=>{if(!dragging)return;viewerX=e.clientX-dragStartX;viewerY=e.clientY-dragStartY;updateViewer();});
+viewerImg?.addEventListener('pointerup',()=>{dragging=false;viewerImg.classList.remove('dragging');});
+viewerImg?.addEventListener('pointercancel',()=>{dragging=false;viewerImg.classList.remove('dragging');});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    if(viewer.classList.contains('open')) closeImageViewer();
+    else closeReport();
+  }
+  if(viewer.classList.contains('open')){
+    if(e.key==='+'){zoomViewer(.2);}
+    if(e.key==='-'){zoomViewer(-.2);}
+    if(e.key==='0'){resetViewer();}
+  }
+});
+
+
+
+/* ===================== RENDER (no need to edit below) ===================== */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target);}}),{threshold:.12});
+function observeReveal(list){list.forEach((el,i)=>{el.classList.add("reveal","spot");el.style.setProperty("--d",(i%3)*.08+"s");io.observe(el);});}
+function animateNumber(el,to,suffix){if(!el)return;const t0=performance.now();(function step(now){const p=Math.min((now-t0)/900,1);el.textContent=Math.round(p*to)+suffix;if(p<1)requestAnimationFrame(step);})(t0);}
+
+/* Nav: mobile menu + scroll progress bar */
+const menuBtn=document.getElementById("menuBtn"),navLinks=document.getElementById("navLinks");
+menuBtn.onclick=()=>{const o=navLinks.classList.toggle("open");menuBtn.setAttribute("aria-expanded",o);};
+navLinks.addEventListener("click",e=>{if(e.target.tagName==="A"){navLinks.classList.remove("open");menuBtn.setAttribute("aria-expanded",false);}});
+const bar=document.getElementById("progress");
+addEventListener("scroll",()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+"%";},{passive:true});
+
+/* Social icons (same icons in hero and Connect section) */
+const SOCIAL=[["github","GitHub"],["linkedin","LinkedIn"],["whatsapp","WhatsApp"],["email","Gmail"]];
+const socialHTML=SOCIAL.map(([k,t])=>`<a href="${LINKS[k]}" ${k==="email"?"":'target="_blank" rel="noopener noreferrer"'} title="${t}" aria-label="${t}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS[k]}"/></svg></a>`).join("");
+document.getElementById("heroSocials").innerHTML=socialHTML;
+document.getElementById("connectIcons").innerHTML=socialHTML;
+
+/* Typing role line */
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const roleEl=document.getElementById("roleLine");
+let ri=0,ci=0,del=false;
+function typeLoop(){const w=roles[ri];roleEl.textContent=del?w.slice(0,ci--):w.slice(0,ci++);
+  if(!del&&ci>w.length){del=true;setTimeout(typeLoop,1200);return;}
+  if(del&&ci<0){del=false;ri=(ri+1)%roles.length;ci=0;}
+  setTimeout(typeLoop,del?40:90);}
+reduce?roleEl.textContent=roles[0]:typeLoop();
+
+/* Hero counters + cursor glow */
+document.getElementById("statProjects").dataset.to=projectsData.length;
+document.querySelectorAll(".stat-num").forEach(el=>animateNumber(el,+el.dataset.to,el.dataset.suffix||""));
+const heroEl=document.querySelector(".hero");
+heroEl.addEventListener("mousemove",e=>{const r=heroEl.getBoundingClientRect();heroEl.style.setProperty("--mx",e.clientX-r.left+"px");heroEl.style.setProperty("--my",e.clientY-r.top+"px");});
+
+/* About + skills */
+document.getElementById("infoCards").innerHTML=infoCardsData.map(c=>`<div class="info-card"><div class="ic">${c.icon}</div><h4>${c.title}</h4><p>${c.desc}</p></div>`).join("");
+document.getElementById("skillGroups").innerHTML=skillGroups.map(g=>`<div class="skill-group"><h4>${g.title}</h4><div class="chips">${g.items.map(x=>`<span class="chip">${x}</span>`).join("")}</div></div>`).join("");
+function drawRadar(){
+  const svg=document.getElementById("radar"),tip=document.getElementById("skillTip"),wrap=svg.parentElement,n=skillsData.length,cx=240,cy=240,R=170,ang=i=>Math.PI*2*i/n-Math.PI/2;
+  let g="",pts=[],pins="";
+  for(let r=1;r<=4;r++)g+=`<polygon points="${skillsData.map((_,i)=>`${cx+Math.cos(ang(i))*R*r/4},${cy+Math.sin(ang(i))*R*r/4}`).join(" ")}" fill="none" stroke="#1b2f4a"/>`;
+  skillsData.forEach((s,i)=>{const a=ang(i),v=R*s.value/100,px=cx+Math.cos(a)*v,py=cy+Math.sin(a)*v,lx=cx+Math.cos(a)*(R+36),ly=cy+Math.sin(a)*(R+36);
+    g+=`<line x1="${cx}" y1="${cy}" x2="${cx+Math.cos(a)*R}" y2="${cy+Math.sin(a)*R}" stroke="#1b2f4a"/>`;pts.push(`${px},${py}`);
+    pins+=`<g class="sk" data-i="${i}" tabindex="0"><circle cx="${lx}" cy="${ly}" r="34" fill="transparent"/><circle cx="${px}" cy="${py}" r="16" fill="transparent"/><circle class="dot" cx="${px}" cy="${py}" r="4" fill="#14b8a6"/><text x="${lx}" y="${ly+4}" fill="#cfe0f2" font-size="13" font-weight="600" text-anchor="middle">${s.label}</text></g>`;});
+  svg.innerHTML=g+`<polygon class="radar-fill" points="${pts.join(" ")}" fill="rgba(20,184,166,.14)" stroke="#14b8a6" stroke-width="2"/>`+pins;
+  const show=el=>{const s=skillsData[+el.dataset.i],r=el.querySelector(".dot").getBoundingClientRect(),w=wrap.getBoundingClientRect();
+    tip.innerHTML=`<b>${s.label}</b>${s.value}% proficiency<div class="bar"><i style="width:${s.value}%"></i></div>`;
+    tip.style.left=r.left-w.left+r.width/2+"px";tip.style.top=r.top-w.top+"px";tip.classList.add("show");
+    svg.querySelectorAll(".sk").forEach(x=>x.classList.toggle("on",x===el));};
+  const hide=()=>{tip.classList.remove("show");svg.querySelectorAll(".sk.on").forEach(x=>x.classList.remove("on"));};
+  svg.addEventListener("mouseover",e=>{const el=e.target.closest(".sk");if(el)show(el);});
+  svg.addEventListener("mouseleave",hide);
+  svg.addEventListener("focusin",e=>{const el=e.target.closest(".sk");if(el)show(el);});
+  svg.addEventListener("focusout",hide);
+  svg.addEventListener("click",e=>{const el=e.target.closest(".sk");el?show(el):hide();});
+}
+let radarDrawn=false;
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!radarDrawn){radarDrawn=true;drawRadar();}}),{threshold:.25}).observe(document.getElementById("skills"));
+
+/* Timeline: round icons sit on the line; the button opens achievements + technologies */
+document.getElementById("timeline").innerHTML=timelineData.map((t,i)=>`<div class="tl-item"><div class="tl-node" style="background:${t.color}">${t.logo}${t.logoImg?`<img src="${img(t.logoImg)}" alt="${t.org} logo" onerror="this.remove()">`:""}</div><h4>${t.title}</h4><div class="org">${t.org}</div><div class="meta">${t.meta}</div><p>${t.desc}</p><button class="tl-toggle" onclick="toggleTl(${i})">Key achievements ▾</button><div class="tl-details" id="tld${i}"><div class="tl-label">Key achievements</div><ul>${t.achievements.map(a=>`<li>${a}</li>`).join("")}</ul><div class="tl-label">Technologies used</div><div class="tl-tools">${t.tools.map(x=>`<span class="tag">${x}</span>`).join("")}</div></div></div>`).join("");
+function toggleTl(i){const d=document.getElementById("tld"+i);d.style.maxHeight=d.style.maxHeight?"":d.scrollHeight+"px";}
+toggleTl(0);
+addEventListener("resize",()=>document.querySelectorAll(".tl-details").forEach(d=>{if(d.style.maxHeight)d.style.maxHeight=d.scrollHeight+"px";}));
+
+/* Projects + filters (filter buttons are built from the categories that exist) */
+/* Projects + filters */
+
+function renderProjects(f) {
+
+  const grid = document.getElementById("projGrid");
+
+  const list = f === "all"
+    ? projectsData
+    : projectsData.filter(p => p.cats.includes(f));
+
+  grid.innerHTML = list.map(p => {
+
+    const i = projectsData.indexOf(p);
+
+    const isExternal = p.externalOnly === true;
+
+    const projectImage = !isExternal
+      ? `
+        <div class="proj-thumb" onclick="openReport(${i})">
+          <img
+            src="${img(p.cover)}"
+            alt="${p.title} preview"
+            loading="lazy"
+          >
+        </div>
+      `
+      : "";
+
+    const projectCount = !isExternal
+      ? `<span class="project-count">${(p.report || []).length} stages</span>`
+      : `<span class="project-count">Interactive Dashboard</span>`;
+
+    const caseStudyLink = !isExternal
+      ? `
+        <a href="#"
+           onclick="openReport(${i}); return false;">
+          View case study
+        </a>
+      `
+      : "";
+
+    const externalLinks = (p.links || []).map(l => `
+      <a
+        href="${l.url}"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        ${l.label} ↗
+      </a>
+    `).join("");
+
+    return `
+      <article class="proj-card">
+
+        ${projectImage}
+
+        <div class="proj-body">
+
+          <div class="project-meta">
+
+            <span>
+              ${filterLabels[p.cats[0]] || ""} project
+            </span>
+
+            ${projectCount}
+
+          </div>
+
+          <h4>${p.title}</h4>
+
+          <p>${p.desc}</p>
+
+          <div class="tags">
+            ${(p.toolTags || []).map(t => `
+              <span class="tag">${t}</span>
+            `).join("")}
+          </div>
+
+          <div class="tags">
+            ${(p.conceptTags || []).map(t => `
+              <span class="tag">${t}</span>
+            `).join("")}
+          </div>
+
+          <div class="proj-links">
+
+            ${caseStudyLink}
+
+            ${externalLinks}
+
+          </div>
+
+        </div>
+
+      </article>
+    `;
+
+  }).join("");
+
+  observeReveal(grid.querySelectorAll(".proj-card"));
+}
+const cats=["powerbi","tableau","excel"].filter(c=>projectsData.some(p=>p.cats.includes(c)));
+document.getElementById("filters").innerHTML=[["all","All"],...cats.map(c=>[c,filterLabels[c]])].map(([id,l],i)=>`<button class="filter-btn ${i?"":"active"}" data-id="${id}">${l}</button>`).join("");
+document.querySelectorAll(".filter-btn").forEach(b=>b.onclick=()=>{document.querySelectorAll(".filter-btn").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderProjects(b.dataset.id);});
+renderProjects("all");
+
+/* Education + certifications */
+document.getElementById("eduGrid").innerHTML=eduData.map(e=>`<div class="plain-card"><h4>${e.title}</h4><div class="org">${e.org}</div><div style="color:var(--text-dim);font-size:.74rem;margin-bottom:6px">${e.meta}</div><ul>${e.points.map(p=>`<li>${p}</li>`).join("")}</ul></div>`).join("");
+document.getElementById("certGrid").innerHTML=certData.map(c=>`<div class="plain-card"><div class="cert-img-wrap"><img src="${img(c.img)}" alt="${c.title}" loading="lazy" onerror="this.parentElement.style.display='none'"></div><h4>${c.title}</h4><div class="org">${c.org}</div><ul>${c.points.map(p=>`<li>${p}</li>`).join("")}</ul></div>`).join("");
+observeReveal(document.querySelectorAll(".about-text,.info-card,.tl-item,.plain-card,.skill-group"));
+
+/* Card spotlight + 3D tilt (mouse devices only) + button ripple */
+document.addEventListener("pointermove",e=>{const c=e.target.closest(".spot");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--x",e.clientX-r.left+"px");c.style.setProperty("--y",e.clientY-r.top+"px");});
+if(matchMedia("(hover:hover)").matches){
+  const pg=document.getElementById("projGrid");
+  pg.addEventListener("mousemove",e=>{const c=e.target.closest(".proj-card");if(!c)return;const r=c.getBoundingClientRect();
+    c.style.transform=`perspective(700px) rotateX(${((e.clientY-r.top)/r.height-.5)*-6}deg) rotateY(${((e.clientX-r.left)/r.width-.5)*6}deg) translateY(-4px)`;});
+  pg.addEventListener("mouseout",e=>{const c=e.target.closest(".proj-card");if(c&&!c.contains(e.relatedTarget))c.style.transform="";});
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".btn-primary,.btn-outline,.cta-btn");if(!b)return;
+  const r=b.getBoundingClientRect(),s=Math.max(r.width,r.height),sp=document.createElement("span");
+  sp.className="ripple";sp.style.cssText=`width:${s}px;height:${s}px;left:${e.clientX-r.left-s/2}px;top:${e.clientY-r.top-s/2}px`;
+  b.appendChild(sp);setTimeout(()=>sp.remove(),650);});
+
+const hp=document.querySelector(".hero-photo");
+if(matchMedia("(hover:hover)").matches&&!reduce){
+  hp.addEventListener("mousemove",e=>{const r=hp.getBoundingClientRect();hp.style.transform=`perspective(800px) rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${((e.clientY-r.top)/r.height-.5)*-14}deg)`;});
+  hp.addEventListener("mouseleave",()=>hp.style.transform="");
+}
+// Contact form via FormSubmit (static-host friendly; no custom backend required)
+const contactForm=document.getElementById('contactForm');
+const formStatus=document.getElementById('formStatus');
+const sendBtn=document.getElementById('sendBtn');
+contactForm?.addEventListener('submit',async(e)=>{
+  e.preventDefault();
+  formStatus.textContent='Sending message...';
+  formStatus.className='form-status';
+  sendBtn.disabled=true;
+  const data=Object.fromEntries(new FormData(contactForm).entries());
+  data._subject=`Portfolio Contact: ${data.subject}`;
+  try{
+    const response=await fetch('https://formsubmit.co/ajax/Amrrgallall@gmail.com',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(data)
+    });
+    const result=await response.json();
+    if(response.ok){
+      contactForm.reset();
+      formStatus.textContent='Message sent successfully. Thank you!';
+      formStatus.className='form-status success';
+    }else{
+      throw new Error(result.message||'Submission failed');
+    }
+  }catch(error){
+    formStatus.textContent='Something went wrong. Please use the Gmail icon to contact me directly.';
+    formStatus.className='form-status error';
+  }finally{
+    sendBtn.disabled=false;
+  }
+});
+
+
+/* Hero background: connected particles (pauses off-screen, fewer on phones, off if reduced motion) */
+const cv=document.getElementById("bgCanvas"),ctx=cv.getContext("2d");
+let W,H;function fit(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;}fit();addEventListener("resize",fit);
+const N=innerWidth<600?28:55,P=Array.from({length:N},()=>({x:Math.random(),y:Math.random(),vx:(Math.random()-.5)*.0006,vy:(Math.random()-.5)*.0006,r:Math.random()*2+.6}));
+let heroOn=true;new IntersectionObserver(e=>heroOn=e[0].isIntersecting).observe(heroEl);
+let tt=0;
+function wave(){tt+=.015;for(let x=0;x<=W;x+=9){const y=H*.8+Math.sin(x*.008+tt)*26+Math.sin(x*.016+tt*.7)*12;ctx.fillStyle=`rgba(6,182,212,${.15+.25*Math.abs(Math.sin(x*.01+tt))})`;ctx.beginPath();ctx.arc(x,y,1.6,0,7);ctx.fill();}}
+function frame(){requestAnimationFrame(frame);if(!heroOn)return;ctx.clearRect(0,0,W,H);wave();
+  P.forEach(p=>{p.x=(p.x+p.vx+1)%1;p.y=(p.y+p.vy+1)%1;});
+  for(let i=0;i<N;i++){const a=P[i],ax=a.x*W,ay=a.y*H;ctx.fillStyle="rgba(20,184,166,.5)";ctx.beginPath();ctx.arc(ax,ay,a.r,0,7);ctx.fill();
+    for(let j=i+1;j<N;j++){const b=P[j],dx=ax-b.x*W,dy=ay-b.y*H,d=dx*dx+dy*dy;
+      if(d<14000){ctx.strokeStyle=`rgba(6,182,212,${.3*(1-d/14000)})`;ctx.beginPath();ctx.moveTo(ax,ay);ctx.lineTo(b.x*W,b.y*H);ctx.stroke();}}}}
+if(!reduce)frame();
+</script>
+</body>
+</html>
